@@ -1,0 +1,30 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Attach to Edge",
+            "port": 9222,
+            "request": "attach",
+            "type": "msedge",
+            "webRoot": "${workspaceFolder}"
+          
+            <div class="icons">
+
+<a href="" style="--color: #1877F2;"> <i class="fa-brands fa-facebook" ></i></a>
+
+<a href="" style="--color: #fdidid;"><i class="fa-brands fa-instagram" ></i></a>
+
+<a href="" style="--color:#fffc00;"><i class="fa-brands fa-snapchat" ></i></a> 
+
+<a href="" style="--color:#4de8f4;"><i class="fa-brands fa-tiktok" ></i></a>
+
+<a href="" style="--color:#25d366;"><i class="fa-brands fa-whatsapp" ></i></a> 
+
+ </div> 
+        }
+
+        
+}
